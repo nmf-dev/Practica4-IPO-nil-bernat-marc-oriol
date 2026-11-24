@@ -12,3 +12,88 @@
 .text-secondary {
     font-size: 1.125rem; /* 18px */
 }
+
+/* Paleta PickUpTCM */
+:root {
+  --brand: #0f2d52;      /* azul oscuro TecnoCampus */
+  --brand-soft: #e7eef7;
+  --yellow: #f7c51e;     /* amarillo PickUpTCM */
+  --accent: #e5323b;     /* rojo (errores / avisos) */
+  --text: #141b25;
+  --muted: #667080;
+  --line: #e3e7ee;
+  --bg: #f5f7fa;
+}
+
+body {
+  margin: 0;
+  padding: 40px 20px;
+  background: var(--bg);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: var(--text);
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* ---------- CARD BASE ---------- */
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(15, 45, 82, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(15, 45, 82, 0.16);
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--brand-soft);
+  border-bottom: 4px solid var(--yellow);
+}
+
+.card .container {
+  padding: 16px 18px 20px;
+}
+
+.card h4 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  color: var(--brand);
+}
+
+.card p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* Etiqueta opcional (Práctica 1, 2...) */
+.card .tag {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--yellow);
+  color: var(--brand);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* Variante destacada: texto sobre azul */
+.card.dark .container { background: var(--brand); }
+.card.dark h4 { color: #fff; }
+.card.dark p { color: #c9d6e6; }

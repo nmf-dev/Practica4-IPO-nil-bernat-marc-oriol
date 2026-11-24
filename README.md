@@ -96,7 +96,7 @@ body {
   font-size: 14px;
   color: var(--muted);
 }
-
+v
 /* Etiqueta opcional (Práctica 1, 2...) */
 .card .tag {
   display: inline-block;

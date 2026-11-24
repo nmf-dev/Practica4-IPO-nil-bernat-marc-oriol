@@ -1,0 +1,50 @@
+.card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(15, 45, 82, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(15, 45, 82, 0.16);
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--brand-soft);
+  border-bottom: 4px solid var(--yellow);
+}
+
+.card .container {
+  padding: 16px 18px 20px;
+}
+
+.card h4 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  color: var(--brand);
+}
+
+.card p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* Etiqueta opcional (Práctica 1, 2...) */
+.card .tag {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--yellow);
+  color: var(--brand);
+  font-size: 12px;
+  font-weight: 700;
+}

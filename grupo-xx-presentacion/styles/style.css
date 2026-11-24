@@ -1,18 +1,3 @@
-/* Títulos de las cards */
-.card-title {
-    font-size: 2.5rem; /* 40px */
-}
-
-/* Texto principal */
-.text-primary {
-    font-size: 1.5rem; /* 24px */
-}
-
-/* Texto secundario */
-.text-secondary {
-    font-size: 1.125rem; /* 18px */
-}
-
 /* Paleta PickUpTCM */
 :root {
   --brand: #0f2d52;      /* azul oscuro TecnoCampus */
@@ -80,6 +65,7 @@ body {
   font-size: 14px;
   color: var(--muted);
 }
+
 
 /* Etiqueta opcional (Práctica 1, 2...) */
 .card .tag {

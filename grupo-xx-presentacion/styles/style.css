@@ -1,0 +1,14 @@
+/* Títulos de las cards */
+.card-title {
+    font-size: 2.5rem; /* 40px */
+}
+
+/* Texto principal */
+.text-primary {
+    font-size: 1.5rem; /* 24px */
+}
+
+/* Texto secundario */
+.text-secondary {
+    font-size: 1.125rem; /* 18px */
+}

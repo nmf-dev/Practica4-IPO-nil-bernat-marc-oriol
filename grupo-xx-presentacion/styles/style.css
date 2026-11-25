@@ -109,3 +109,29 @@ body {
 .cards.una .card p  { font-size: 17px; line-height: 1.5; }
 .cards.una .card p + p { margin-top: 10px; }
 .cards.una .card .container { padding: 24px 32px 32px; }
+
+/* Portada */
+.portada {
+  max-width: 900px;
+  margin: 0 auto 32px;
+  text-align: center;
+}
+.portada .tag {
+  display: inline-block;
+  padding: 6px 18px;
+  border-radius: 999px;
+  background: var(--yellow);
+  color: var(--brand);
+  font-size: 18px;
+  font-weight: 700;
+}
+.portada h1 {
+  margin: 12px 0 6px;
+  font-size: 64px;
+  color: var(--brand);
+}
+.portada p {
+  margin: 0;
+  font-size: 20px;
+  color: var(--muted);
+}

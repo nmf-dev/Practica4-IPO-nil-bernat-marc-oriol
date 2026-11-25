@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -10,36 +11,60 @@
 
 <body>
 
-    <div class="cards">
+    <div class="cards big una">
 
-        <div class="card">
-            <img src="images/7html.png" alt="Captura de la práctica 7">
-            <div class="container">
-                <span class="tag card-title">7.HTML</span>
-                <h4><b>Benchmarking y prototipo</b></h4>
-                <p>
-                    <ul>
-                        <li>Estructura HTML de la página de producto.</li>
-                        <li>Imagen, nombre, precio y descripción.</li>
-                        <li>Opciones de personalización con checkbox.</li>
-                        <li>Selección de cantidad y añadir al pedido.</li>
-                        <li>Accesibilidad mediante atributos alt y etiquetas label.
-                            
-                        </li>
-                    </ul>
-                </p>
+        <div class="card with-images">
 
-                
+            <!-- CAPTURAS DE LA PÁGINA Y DEL CÓDIGO -->
+            <div class="images">
+                <img src="images/7html.png"
+                     alt="Página de detalle del bocadillo de jamón sin estilos CSS">
+
+                <img src="images/codigo7HTML.png"
+                     alt="Código HTML de las opciones de personalización">
             </div>
+
+            <!-- INFORMACIÓN TÉCNICA DE LA DERECHA -->
+            <div class="container">
+
+                <span class="tag">7. HTML</span>
+
+                <h4>Explicación del código HTML</h4>
+
+                <h3>1. Estructura del contenido</h3>
+                <ul>
+                    <li><b>&lt;h2&gt;:</b> define el encabezado de segundo nivel de la sección.</li>
+
+                    <li><b>&lt;dl&gt;:</b> crea una lista de descripciones.</li>
+
+                    <li><b>&lt;dt&gt;:</b> representa cada término dentro de la lista.</li>
+                </ul>
+
+                <h3>2. Campos de formulario</h3>
+                <ul>
+                    <li><b>input type="checkbox":</b> crea controles booleanos independientes que permiten marcar varias opciones simultáneamente.</li>
+
+                    <li><b>id:</b> establece un identificador único para cada control.</li>
+
+                    <li><b>name="opciones":</b> agrupa los campos bajo el mismo nombre.</li>
+
+                    <li><b>value:</b> define el valor que representa cada opción.</li>
+                </ul>
+
+                <h3>3. Asociación y accesibilidad</h3>
+                <ul>
+                    <li><b>&lt;label&gt;:</b> proporciona el texto descriptivo del control.</li>
+
+                    <li><b>for:</b> establece la asociación entre la etiqueta y el input mediante su id.</li>
+
+                    <li>Permite activar la casilla pulsando también sobre el texto.</li>
+                </ul>
+
+            </div>
+
         </div>
 
     </div>
 
 </body>
-
-
-
-
-
-
 </html>

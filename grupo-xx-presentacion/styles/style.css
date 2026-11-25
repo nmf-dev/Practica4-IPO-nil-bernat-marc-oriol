@@ -304,11 +304,10 @@ body {
   box-shadow: 0 6px 16px rgba(15, 45, 82, 0.2);
 }
 
-.btn:focus-visible {xºx
+.btn:focus-visible {
   outline: 3px solid var(--brand);
   outline-offset: 3px;
 }
-
 /* Variante: botón secundario (Atrás) */
 .btn.secundario {
   background: transparent;

@@ -174,14 +174,17 @@ body {
 .card.grande .imagenes.dos img:first-child {
   width: 60%;
   justify-self: center;
+}
+
+.cards.una {
+  grid-template-columns: 1fr;
+  max-width: 900px;
+}
 
 .cards.una .card h4 { font-size: 28px; }
 .cards.una .card p  { font-size: 17px; line-height: 1.5; }
 .cards.una .card p + p { margin-top: 10px; }
 .cards.una .card .container { padding: 24px 32px 32px; }
- 
-}
-
 
 
 /* ---------- CARD BIG CON DOS FOTOS (grandes y sin recortes) ---------- */
@@ -301,7 +304,7 @@ body {
   box-shadow: 0 6px 16px rgba(15, 45, 82, 0.2);
 }
 
-.btn:focus-visible {
+.btn:focus-visible {xºx
   outline: 3px solid var(--brand);
   outline-offset: 3px;
 }

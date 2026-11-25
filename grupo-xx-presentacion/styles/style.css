@@ -98,3 +98,14 @@ body {
 .text-secondary {
     font-size: 1.125rem; /* 18px */
 }
+
+/* Página con una sola card grande */
+.cards.big {
+  grid-template-columns: 1fr;
+  max-width: 900px;
+}
+
+.cards.una .card h4 { font-size: 28px; }
+.cards.una .card p  { font-size: 17px; line-height: 1.5; }
+.cards.una .card p + p { margin-top: 10px; }
+.cards.una .card .container { padding: 24px 32px 32px; }

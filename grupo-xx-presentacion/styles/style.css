@@ -205,3 +205,19 @@ body {
   font-size: 20px;
   color: var(--muted);
 }
+
+/* ---------- AJUSTES PARA LAS CARDS DE LA PRESENTACIÓN ---------- */
+
+/* Una sola imagen: sin el límite del 45% */
+.card.with-images .images img:only-child {
+  max-width: 100%;
+  object-position: center;
+}
+
+/* Título de la card: negro y tamaño mínimo para proyector */
+.card .card-title {
+  margin: 12px 0 16px;
+  font-size: 2.5rem;
+  line-height: 1.1;
+  color: #000;
+}

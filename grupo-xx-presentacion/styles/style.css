@@ -135,3 +135,46 @@ body {
   font-size: 20px;
   color: var(--muted);
 }
+
+/* ---------- BOTONES ---------- */
+.btn {
+  display: inline-block;
+  padding: 14px 36px;
+  border: 2px solid var(--yellow);
+  border-radius: 999px;
+  background: var(--yellow);
+  color: var(--brand);
+  font: inherit;
+  font-size: 18px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(15, 45, 82, 0.2);
+}
+
+.btn:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 3px;
+}
+
+/* Variante: botón secundario (Atrás) */
+.btn.secundario {
+  background: transparent;
+  border-color: var(--brand);
+}
+
+/* Contenedor de navegación: Atrás a la izquierda, Adelante a la derecha */
+.navegacion {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  max-width: 900px;
+  margin: 32px auto 0;
+}

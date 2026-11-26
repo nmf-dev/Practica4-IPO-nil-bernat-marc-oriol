@@ -84,17 +84,15 @@ body {
 
 
 .card.grande {
-  grid-column: 1 / -1;   /* ocupa toda la fila */
+  grid-column: 1 / -1;
 }
+.card.grande:hover { transform: none; }
 
-.card.grande:hover {
-  transform: none;
-}
-
+/* ---------- CARD GRANDE CON VARIAS IMÁGENES (páginas 5 y 6) ---------- */
 .card.grande .imagenes {
   display: grid;
-  grid-template-columns: 1fr 190px;
-  grid-template-rows: 150px 150px;
+  grid-template-columns: 1fr 28%;
+  grid-template-rows: 26vh 26vh;          /* filas con altura fija: nada se pisa */
   gap: 10px;
   padding: 12px;
   background: var(--brand-soft);
@@ -104,77 +102,32 @@ body {
 .card.grande .imagenes img {
   width: 100%;
   height: 100%;
+  min-width: 0;
   aspect-ratio: auto;
   object-fit: contain;
   background: #fff;
   border: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
   border-radius: 10px;
 }
 
-
+/* El móvil ocupa la columna derecha entera */
 .card.grande .imagenes img.movil {
   grid-column: 2;
   grid-row: 1 / span 2;
 }
 
-.card.grande .container {
-  padding: 20px 24px 24px;
-}
-
-.card.grande h4 {
-  font-size: 22px;
-}
-
-.card.grande p {
-  margin-bottom: 8px;
-  font-size: 15px;
-  line-height: 1.5;
-}
-
-@media (max-width: 600px) {
-  .card.grande .imagenes {
-    grid-template-columns: 1fr;
-    grid-template-rows: auto;
-  }
-  .card.grande .imagenes img,
-  .card.grande .imagenes img.movil {
-    grid-column: auto;
-    grid-row: auto;
-    height: 200px;
-  }
-}
-
+/* Página 6: dos imágenes en una sola fila */
 .card.grande .imagenes.dos {
-  grid-template-columns: 1fr 170px;
-  grid-template-rows: auto;
-  align-items: center;
+  grid-template-rows: calc(52vh + 10px);
 }
-
-.card.grande .imagenes.dos img {
-  height: auto;
-}
-
 .card.grande .imagenes.dos img.movil {
-  grid-column: 2;
-  grid-row: auto;
-  width: 100%;
+  grid-row: 1;
 }
 
-@media (max-width: 600px) {
-  .card.grande .imagenes.dos {
-    grid-template-columns: 1fr;
-  }
-  .card.grande .imagenes.dos img.movil {
-    grid-column: auto;
-    width: 60%;
-    justify-self: center;
-  }
-}
-
-.card.grande .imagenes.dos img:first-child {
-  width: 60%;
-  justify-self: center;
-}
+.card.grande .container { padding: 20px 24px 24px; }
+.card.grande h4 { font-size: 22px; }
+.card.grande p { margin-bottom: 8px; font-size: 15px; line-height: 1.5; }
 
 .cards.una {
   grid-template-columns: 1fr;
@@ -338,4 +291,60 @@ body {
   gap: 16px;
   max-width: 900px;
   margin: 32px auto 0;
+}
+
+/* ---------- TODO EN UNA PANTALLA, SIN SCROLL ---------- */
+body {
+  box-sizing: border-box;
+  height: 100vh;
+  padding: 24px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.portada { margin-bottom: 16px; }
+.portada h1 { font-size: clamp(36px, 7vh, 64px); }
+
+.cards {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+}
+
+.navegacion {
+  flex-shrink: 0;
+  margin-top: 16px;
+}
+
+
+
+/* Una card con UNA sola imagen (portada, benchmarking, sketch):
+   la imagen se ajusta al hueco que queda */
+.cards.una { grid-template-rows: minmax(0, 1fr); }
+
+.cards.una > .card:not(.grande):not(.with-images) {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+.cards.una > .card:not(.grande):not(.with-images) > img {
+  flex: 1;
+  min-height: 0;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+
+/* Card de HTML (fotos a la izquierda, texto a la derecha) */
+.card.with-images { height: 100%; }
+
+/* Páginas 5 y 6 un poco más anchas */
+.cards.ancha { max-width: 1150px; }
+
+/* La card grande no se estira: sin hueco blanco debajo del texto */
+.cards.una > .card.grande {
+  align-self: center;
+}
+.cards.una:has(> .card.grande) {
+  grid-template-rows: auto;
+  align-content: center;
 }

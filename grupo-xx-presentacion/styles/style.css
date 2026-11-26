@@ -348,3 +348,36 @@ body {
   grid-template-rows: auto;
   align-content: center;
 }
+
+/* Texto pequeño de las cards en negro */
+.card p {
+  color: #000;
+}
+
+/* ---------- PÁGINA DE CONCLUSIONES: dos columnas ---------- */
+.dos-columnas {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin-top: 8px;
+}
+
+.dos-columnas h4 {
+  margin-bottom: 12px;
+}
+
+/* Línea amarilla entre las dos columnas */
+.dos-columnas > div + div {
+  border-left: 4px solid var(--yellow);
+  padding-left: 40px;
+}
+
+/* Cards solo de texto (dificultades, conclusiones): sin hueco debajo */
+.cards.una:has(.dos-columnas) {
+  grid-template-rows: auto;
+  align-content: center;
+}
+
+.cards.una > .card:has(.dos-columnas) {
+  height: auto;
+}
